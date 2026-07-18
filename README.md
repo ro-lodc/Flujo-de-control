@@ -28,3 +28,4 @@ g++ -o promedios promedios.cpp
 
 ## Capturas de pantalla
 ![image alt](https://github.com/ro-lodc/Flujo-de-control/blob/main/5fcd2647-09b3-485d-9d49-b0ea32b8904d.jpg?raw=true)
+![image alt](https://github.com/ro-lodc/Flujo-de-control/blob/main/6a0b81b7-4b3e-4da2-951d-2845a5b20c80.jpg?raw=true)
